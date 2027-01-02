@@ -26,3 +26,51 @@ main h2,main h3{font-family:Arial,Helvetica,sans-serif!important;color:var(--mnc
 body>footer{background:#080808!important;color:var(--mnc-muted)!important;border-top:1px solid var(--mnc-line)!important;text-align:center;padding:32px 20px!important} .mnc-footer-brand img{width:115px!important;height:auto!important;margin:0 auto 14px;display:block}
 @media(max-width:760px){main .intro.mnc-hero-split{grid-template-columns:1fr!important;min-height:0;gap:32px!important;padding:55px 0 32px!important}main .mnc-hero-copy h1{font-size:clamp(39px,10vw,68px)!important}main .mnc-hero-logo{min-height:210px;max-height:300px;aspect-ratio:1.65}main .mnc-hero-logo img{max-width:290px!important}body>header{min-height:68px;padding:10px 20px!important}body>header>a img{width:85px!important}.mnc-hero-actions a{padding:14px!important}main #mnc-tire-stickers{padding:23px!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.mnc-hero-logo img{animation:none!important}}
+
+/* Founder / 2027 editorial portrait update */
+main #founder .mnc-founder-grid{align-items:start!important}
+main #founder .mnc-founder-gallery{gap:16px!important;min-width:0}
+main #founder .mnc-founder-portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+main #founder .mnc-founder-portrait{position:relative;aspect-ratio:3/4!important;min-height:0!important;margin:0!important;border-radius:0!important;overflow:hidden;isolation:isolate;background:#090909}
+main #founder .mnc-founder-portrait .mnc-founder-portrait-image{display:block;width:100%!important;height:100%!important;object-fit:contain!important;object-position:center!important;filter:none!important;animation:none!important}
+main #founder .mnc-founder-portrait .mnc-founder-watermark{position:absolute!important;bottom:9px!important;right:9px!important;width:30%!important;max-width:96px!important;height:auto!important;object-fit:contain!important;padding:4px!important;background:rgba(0,0,0,.55)!important;opacity:.88!important;filter:none!important;animation:none!important;pointer-events:none;z-index:2}
+main #founder .mnc-founder-blog-photo{width:100%;max-width:360px;align-self:center;border-radius:0!important}
+@media(max-width:760px){main #founder .mnc-founder-grid{grid-template-columns:minmax(0,1fr)!important}main #founder .mnc-founder-portraits{gap:8px}main #founder .mnc-founder-portrait .mnc-founder-watermark{bottom:6px!important;right:6px!important;width:32%!important;padding:3px!important}}
+
+/* Technical education library / 2027 */
+main #technical-education{margin:20px 0 0;padding:clamp(42px,6vw,90px) 0;border-top:1px solid var(--mnc-line);border-bottom:1px solid var(--mnc-line);color:var(--mnc-ink);background:var(--mnc-bg);scroll-margin-top:30px}
+#technical-education .mnc-library-heading{max-width:850px;margin-bottom:32px}
+#technical-education .mnc-library-heading h2{font-size:clamp(34px,6vw,76px);font-weight:900;margin:16px 0 18px;letter-spacing:-.055em!important;line-height:.98!important}
+#technical-education .mnc-library-heading p,#technical-education .mnc-library-roadmap>p{max-width:780px;font-size:16px;line-height:1.7;color:var(--mnc-muted)}
+#technical-education .mnc-manual-feature{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(22px,5vw,70px);align-items:center;background:var(--mnc-panel);border:1px solid var(--mnc-line);padding:clamp(18px,4vw,52px);min-width:0}
+#technical-education .mnc-manual-cover{margin:0;min-width:0;display:grid;justify-items:center;gap:13px}
+#technical-education .mnc-manual-cover img{display:block;width:100%;height:auto;max-width:390px;box-shadow:10px 14px 0 #0005,0 18px 40px #0007;border:1px solid #57524a;object-fit:contain}
+#technical-education .mnc-manual-cover figcaption{font:700 10px/1.5 monospace;letter-spacing:.12em;text-align:center;color:var(--mnc-muted);margin-top:6px}
+#technical-education .mnc-manual-copy{min-width:0}
+#technical-education .mnc-manual-badge{display:inline-block;background:var(--mnc-accent);color:#101010;padding:8px 12px;font:800 10px/1.4 Arial,sans-serif;letter-spacing:.13em}
+#technical-education .mnc-manual-volume{font:700 11px/1.4 monospace;letter-spacing:.12em;color:var(--mnc-accent);margin:22px 0 12px}
+#technical-education .mnc-manual-copy h3{font-size:clamp(30px,4.4vw,58px);font-weight:900;line-height:1;letter-spacing:-.05em;margin:0 0 12px}
+#technical-education .mnc-manual-subtitle{color:var(--mnc-ink);font-size:16px;font-weight:700;margin:0 0 16px}
+#technical-education .mnc-manual-copy p{line-height:1.65}
+#technical-education .mnc-manual-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--mnc-line);padding:16px 0;gap:10px;margin:24px 0}
+#technical-education .mnc-manual-stats div{display:grid;gap:5px;align-content:start;min-width:0}
+#technical-education .mnc-manual-stats strong{font-size:clamp(24px,3vw,36px);line-height:1;color:var(--mnc-accent)}
+#technical-education .mnc-manual-stats span{font:700 9px/1.4 monospace;color:var(--mnc-muted);overflow-wrap:anywhere}
+#technical-education .mnc-manual-download,#technical-education .mnc-library-links a{display:inline-flex;justify-content:space-between;align-items:center;gap:18px;padding:15px 18px;border:1px solid var(--mnc-accent);background:var(--mnc-accent);color:#101010!important;text-decoration:none!important;font:800 11px/1.4 Arial,sans-serif;letter-spacing:.07em;max-width:100%}
+#technical-education .mnc-manual-download:hover,#technical-education .mnc-library-links a:hover{opacity:.82}
+#technical-education .mnc-manual-read{display:inline-block;margin:14px 0 0 14px;font-size:12px;color:var(--mnc-accent);text-decoration:underline;text-underline-offset:4px}
+#technical-education .mnc-manual-note{font-size:12px;margin:16px 0 0;color:var(--mnc-muted)}
+#technical-education .mnc-library-roadmap{margin-top:clamp(42px,6vw,78px)}
+#technical-education .mnc-library-roadmap h3{font-size:clamp(24px,3.3vw,43px);font-weight:900;letter-spacing:-.035em;line-height:1.06;margin:13px 0}
+#technical-education .mnc-library-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:26px 0 32px}
+#technical-education .mnc-library-grid article{padding:22px;background:var(--mnc-panel);border:1px solid var(--mnc-line);min-width:0}
+#technical-education .mnc-library-grid span{font:700 10px/1.4 monospace;letter-spacing:.12em;color:var(--mnc-accent)}
+#technical-education .mnc-library-grid h4{font-size:19px;line-height:1.15;color:var(--mnc-ink);margin:13px 0 8px}
+#technical-education .mnc-library-grid p{font-size:14px;line-height:1.6;margin:0}
+#technical-education .mnc-library-support{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:28px;border-top:1px solid var(--mnc-line);padding-top:30px}
+#technical-education .mnc-library-support p{max-width:760px;font-size:15px;line-height:1.7}
+#technical-education .mnc-library-links{display:grid;gap:10px}
+#technical-education .mnc-library-links a+a{background:transparent;color:var(--mnc-accent)!important}
+@media(max-width:950px){#technical-education .mnc-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){#technical-education .mnc-manual-feature,#technical-education .mnc-library-support{grid-template-columns:minmax(0,1fr)}#technical-education .mnc-manual-cover img{max-width:300px}#technical-education .mnc-manual-read{display:block;margin-left:0}#technical-education .mnc-library-links{justify-items:start}}
+@media(max-width:400px){#technical-education .mnc-library-grid{grid-template-columns:1fr}#technical-education .mnc-manual-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}

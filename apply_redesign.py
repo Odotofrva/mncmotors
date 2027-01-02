@@ -72,8 +72,27 @@ def apply_v3(source):
         source=re.sub(r'<script\b(?=[^>]*\bsrc=[\'"][^\'"]*model-viewer[^\'"]*\.js[\'"])[^>]*>.*?</script\s*>','',source,flags=re.I|re.S)
     return source
 
+FOUNDER_COPY = '''<div class="mnc-founder-copy">
+  <div class="mnc-founder-kicker">THE FOUNDER / ORION AKA (ONETO) / ORIGINALITY HAS ORIGINS</div>
+  <h2 id="mnc-founder-heading">THE ROAD TO<br>DIAGNOSTIC MASTERY.</h2>
+  <p class="mnc-founder-intro">I'm <strong>Orion, also known as ONETO</strong>, the founder of MENOCLONE MOTORS. My goal is to become a master automotive technician with a specialization in Audi and Volkswagen electrical systems, while building the skills to diagnose and service import vehicles as a whole.</p>
+  <p>My passion for Audi is personal. I once owned a 2009 Audi A5 coupe that I lost during Hurricane Helene. Losing that car deepened my determination to understand the engineering behind the vehicles I love, not just drive them.</p>
+  <p>My background in electrical troubleshooting, embedded systems, Arduino, Raspberry Pi and Linux gives me a foundation for this journey. In 2027, my immediate focus is preparing for the <strong>ASE A6 Electrical/Electronic Systems certification</strong> and gaining practical experience alongside experienced technicians.</p>
+  <div class="mnc-founder-study"><h3>WHAT I AM STUDYING</h3><ul><li>Battery, starting and smart charging systems</li><li>Voltage drop testing, wiring diagrams and circuit diagnosis</li><li>Audi/VW energy management, VCDS and factory diagnostic workflows</li><li>CAN and LIN networks, parasitic draw and oscilloscope analysis</li></ul></div>
+  <p>I want MENOCLONE MOTORS to grow into an independent import-focused garage in the Carolinas, built on accurate measurements, disciplined troubleshooting and continuous learning. Through our technical manuals, research projects and journal, I want to share the knowledge I gain along the way and help others develop their own skills.</p>
+  <p class="mnc-founder-principle">Measure. Analyze. Diagnose. Repair. Verify.</p>
+  <div class="mnc-founder-blog"><h3>FOLLOW THE LEARNING GARAGE</h3><p>Follow my progress as I study Audi and Volkswagen, prepare for ASE certification, explore import technology and build the foundations of MENOCLONE MOTORS.</p><a class="mnc-founder-blog-button" href="https://substack.com/@mncmotorsports" rel="noopener noreferrer" target="_blank">VISIT OUR MOTORS BLOG ↗</a></div>
+</div>'''
+
+def apply_v4(source):
+    # Replace just the About section, including the previous Learning Garage cover.
+    section = '<section aria-labelledby="mnc-founder-heading" class="mnc-founder" id="founder"><div class="mnc-founder-grid">' + FOUNDER_COPY + '<div class="mnc-founder-gallery">' + PORTRAITS + '</div></div></section>'
+    source,n=re.subn(r'<section\b(?=[^>]*\bid=[\'"]founder[\'"])[^>]*>.*?</section\s*>',lambda _:section,source,count=1,flags=re.I|re.S)
+    if n!=1:raise ValueError('Founder section not found; no changes made')
+    return source
+
 def transform(source):
-    return apply_v3(apply_v2(apply_v1(source)))
+    return apply_v4(apply_v3(apply_v2(apply_v1(source))))
 
 def main():
     ap=argparse.ArgumentParser();ap.add_argument('checkout',type=Path,help='Existing repository folder containing index.html');args=ap.parse_args();root=args.checkout.resolve();page=root/'index.html';original=page.read_text(encoding='utf-8');updated=transform(original)
@@ -87,5 +106,5 @@ def main():
     name='MENOCLONE_MOTORS_Battery_Charging_Systems_2027.pdf'
     a,b=BASE/'downloads'/name,root/'downloads'/name
     if a.resolve()!=b.resolve():shutil.copy2(a,b)
-    page.write_text(updated,encoding='utf-8');print('V3 applied. Commit index.html, the included assets, and the PDF; keep the backup local.')
+    page.write_text(updated,encoding='utf-8');print('V4 applied. Commit index.html, the included assets, and the PDF; keep the backup local.')
 if __name__=='__main__':main()

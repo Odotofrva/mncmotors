@@ -74,3 +74,12 @@ main #technical-education{margin:20px 0 0;padding:clamp(42px,6vw,90px) 0;border-
 @media(max-width:950px){#technical-education .mnc-library-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){#technical-education .mnc-manual-feature,#technical-education .mnc-library-support{grid-template-columns:minmax(0,1fr)}#technical-education .mnc-manual-cover img{max-width:300px}#technical-education .mnc-manual-read{display:block;margin-left:0}#technical-education .mnc-library-links{justify-items:start}}
 @media(max-width:400px){#technical-education .mnc-library-grid{grid-template-columns:1fr}#technical-education .mnc-manual-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+
+/* V4 / Founder: technical development */
+main #founder .mnc-founder-intro{font-size:clamp(16px,1.5vw,19px);line-height:1.7;color:var(--mnc-ink)!important}
+main #founder .mnc-founder-study{margin:24px 0;padding:20px 0;border-top:1px solid var(--mnc-line);border-bottom:1px solid var(--mnc-line)}
+main #founder .mnc-founder-study h3{font:700 12px/1.5 monospace!important;letter-spacing:.12em!important;color:var(--mnc-accent)!important;margin:0 0 12px}
+main #founder .mnc-founder-study ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+main #founder .mnc-founder-study li{position:relative;padding-left:18px;line-height:1.55;color:var(--mnc-ink);font-size:14px}
+main #founder .mnc-founder-study li::before{content:'+';position:absolute;left:0;color:var(--mnc-accent);font-family:monospace}
+main #founder .mnc-founder-principle{font-weight:700;letter-spacing:.02em;color:var(--mnc-accent)!important}

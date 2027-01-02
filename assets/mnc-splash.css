@@ -1,0 +1,8 @@
+/* The splash is a progressive enhancement; CSS hides it without JavaScript. */
+#mnc-splash{display:none;position:fixed;inset:0;z-index:2147483647;background:#000;place-items:center;opacity:1;visibility:visible;transition:opacity .75s cubic-bezier(.22,.61,.36,1),visibility .75s;isolation:isolate}
+html.mnc-splash-active #mnc-splash,html.mnc-splash-exit #mnc-splash{display:grid}
+html.mnc-splash-active body{overflow:hidden!important}
+html.mnc-splash-exit #mnc-splash{opacity:0;visibility:hidden;pointer-events:none}
+#mnc-splash img{width:clamp(180px,45vw,400px);height:auto;max-height:65vh;object-fit:contain;display:block;animation:mncLogoEnter .65s ease-out both;filter:none;transform-origin:center}
+@keyframes mncLogoEnter{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#mnc-splash,#mnc-splash img{animation:none;transition:none}}
